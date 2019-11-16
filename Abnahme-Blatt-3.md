@@ -4,7 +4,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 ### Teilgruppe 1, 19.11.2019, 11:45 - 13:15
 
 1. Laur Moritz, Rettlinger Carolin [Pumukl](https://github.com/ob-vss-ws19/blatt-3-pumukl)
-2. ...
+2. Schröder Paul, Westphal Alexander
 
 
 ### Teilgruppe 2, 25.11.2019, 10:00 - 11:30
