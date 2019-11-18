@@ -6,10 +6,11 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 1. Laur Moritz, Rettlinger Carolin [Pumukl](https://github.com/ob-vss-ws19/blatt-3-pumukl)
 2. Westphal Alexander, Schröder Paul [Link](https://github.com/ob-vss-ws19/blatt-3-pwn)
 3. Denis Angeletta [Link](https://github.com/ob-vss-ws19/blatt-3-angelosolo)
+4. Teng Fung Lam, Beniamin Bratulescu [Link](https://github.com/ob-vss-ws19/blatt-3-wolfgang-pass-auf)
 
 
 ### Teilgruppe 2, 25.11.2019, 10:00 - 11:30
 
-1. ...
+1. ..
 2. ...
 
