@@ -12,7 +12,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 7. Fabian Reinold, Leon Lukas [Link](https://github.com/ob-vss-ws19/blatt-3-chupa-chups)
 8. Johannes Walter [Link](https://github.com/ob-vss-ws19/blatt-3-wannacry)
 9. Salih Uysal, Junior Contreras [Link](https://github.com/ob-vss-ws19/blatt-3-salcon)
-
+10. Beil Benedikt [Link](https://github.com/ob-vss-ws19/blatt-3-dehnmaster-gmbh-co-kg)
 ### Teilgruppe 2, 25.11.2019, 10:00 - 11:30
 
 1. Klaus Riedl,Malaz Albawarshi [Link](https://github.com/ob-vss-ws19/blatt-3-gunther)
