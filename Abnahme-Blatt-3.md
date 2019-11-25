@@ -20,3 +20,4 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 3. Nils Wimmer, Lukas Brunner [Link](https://github.com/ob-vss-ws19/blatt-3-nils-lukas)
 4. Sercan Köse, Bahadir Süzer [Link](https://github.com/ob-vss-ws19/blatt-3-suedachse)
 5. Markus Wiesheu, Andreas Kramer [Link](https://github.com/ob-vss-ws19/blatt-3-skrrra)
+6. Christoph Magios, Alexander Diekhof [Link](https://github.com/ob-vss-ws19/blatt-3-diekhofmagios)
